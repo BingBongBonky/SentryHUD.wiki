@@ -1,5 +1,5 @@
 # Downloading
-Click [here](https://github.com/BingBongBonky/SentryHud/releases) to find the latest official release, or click [here](https://github.com/BingBongBonky/SentryHud/archive/refs/heads/dev.zip) to download the newest "beta" release. I would recommend going with the official release however. 
+Click [here](https://github.com/BingBongBonky/SentryHud/releases) to find the latest official release, or click [here](https://github.com/BingBongBonky/SentryHud/archive/refs/heads/release.zip) to download the newest "beta" release. I would recommend going with the official release however. 
 
 # Installation
 First things first, find your ```custom``` folder. The default location should be ```C:\Program Files (x86)\Steam\SteamApps\common\Team Fortress 2\tf\custom```. If you installed it on a drive that isn't your Windows Drive, check ```[Drive Letter]:\Steam\SteamApps\common\Team Fortress 2\tf\custom``` or a path similar to that. If you do not have a ```custom``` folder, make one. After that the instructions are pretty simple.
