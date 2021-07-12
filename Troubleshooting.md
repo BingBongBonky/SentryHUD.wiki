@@ -10,7 +10,7 @@ Make sure that the folders ```materials```, ```scripts```, ```resource```, and `
 You likely have another HUD installed that you forgot to remove. In the same ```custom``` folder look to see if there is any other HUD folder you have installed. If you have one, delete it.
 
 # Some HUD elements are missing.
-While it is possible that this is a problem with the HUD, remember that some configs such as mastercomfig's "ver-low" disables some HUD elements. Try removing the config and see if it works then. 
+While it is possible that this is a problem with the HUD, remember that some configs such as mastercomfig's "very-low" disables some HUD elements. Try removing the config and see if it works then. 
 
 # I still have a problem and I can't fix it.
 Contact me on [Steam](https://steamcommunity.com/id/HealingSentry/) or Discord @ King Stupid#7555
