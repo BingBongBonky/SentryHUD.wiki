@@ -5,3 +5,5 @@
 * **[Troubleshooting](https://github.com/BingBongBonky/SentryHud/wiki/Troubleshooting)**
 
 ## Customization
+* **[Basic Customizations](https://github.com/BingBongBonky/SentryHUD/wiki/Basic-Customizations)**
+* **[Customizing Bookmarks](https://github.com/BingBongBonky/SentryHUD/wiki/Bookmark-Customization)**
