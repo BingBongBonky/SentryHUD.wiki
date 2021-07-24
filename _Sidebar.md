@@ -7,3 +7,4 @@
 ## Customization
 * **[Basic Customizations](https://github.com/BingBongBonky/SentryHUD/wiki/Basic-Customizations)**
 * **[Customizing Bookmarks](https://github.com/BingBongBonky/SentryHUD/wiki/Bookmark-Customization)**
+* **[Changing the Background](https://github.com/BingBongBonky/SentryHUD/wiki/Changing-the-Background)**
