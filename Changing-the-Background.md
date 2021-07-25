@@ -10,4 +10,4 @@
 8) Save the image to `tf\custom\sentryhud\materials\console\background_upward_widescreen` if you're on 16:19. If you're on 4:3 save it to `tf\custom\sentryhud\materials\console\background_upward`.
 9) Boot up your game to see if it worked.
 
-On this HUD, I would recommend keeping the main focus on the left-hand side because that's where it'll be most visible. Try to stick with graphics as most images class with graphics. 
+On this HUD, I would recommend keeping the main focus on the left-hand side because that's where it'll be most visible. Try to stick with graphics as most images clash with graphics. 
